@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:19:37.911493Z",
+  "last_updated": "2026-12-19T22:40:38.408971Z",
   "total_models": 479,
   "models": [
     {
@@ -173,15 +173,15 @@
     {
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
-      "input_price_per_mtok": 0.15,
+      "input_price_per_mtok": 0.034,
       "output_price_per_mtok": 0.6,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 1.5,
-        "code_review_cost_per_1k": 1.35,
-        "structured_extraction_cost_per_1k": 0.405
+        "tech_summary_cost_per_1k": 0.572,
+        "code_review_cost_per_1k": 1.002,
+        "structured_extraction_cost_per_1k": 0.231
       }
     },
     {
@@ -1979,15 +1979,15 @@
     {
       "provider": "~deepseek",
       "model_id": "~deepseek/deepseek-flash-latest",
-      "input_price_per_mtok": 0.15,
+      "input_price_per_mtok": 0.034,
       "output_price_per_mtok": 0.6,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 1.5,
-        "code_review_cost_per_1k": 1.35,
-        "structured_extraction_cost_per_1k": 0.405
+        "tech_summary_cost_per_1k": 0.572,
+        "code_review_cost_per_1k": 1.002,
+        "structured_extraction_cost_per_1k": 0.231
       }
     },
     {
@@ -4359,15 +4359,15 @@
     {
       "provider": "Qwen",
       "model_id": "qwen/qwen3.5-9b",
-      "input_price_per_mtok": 0.07,
-      "output_price_per_mtok": 0.103,
+      "input_price_per_mtok": 0.085,
+      "output_price_per_mtok": 0.125,
       "context_length": 262144,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.6115,
-        "code_review_cost_per_1k": 0.3645,
-        "structured_extraction_cost_per_1k": 0.1359
+        "tech_summary_cost_per_1k": 0.7425,
+        "code_review_cost_per_1k": 0.4425,
+        "structured_extraction_cost_per_1k": 0.165
       }
     },
     {
