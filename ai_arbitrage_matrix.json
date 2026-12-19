@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T09:46:07.260230Z",
+  "last_updated": "2026-12-19T16:19:37.911493Z",
   "total_models": 479,
   "models": [
     {
@@ -1209,15 +1209,15 @@
     {
       "provider": "Minimax",
       "model_id": "minimax/minimax-m3.1-flash",
-      "input_price_per_mtok": 0.15,
-      "output_price_per_mtok": 0.6,
+      "input_price_per_mtok": 0.075,
+      "output_price_per_mtok": 0.3,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 1.5,
-        "code_review_cost_per_1k": 1.35,
-        "structured_extraction_cost_per_1k": 0.405
+        "tech_summary_cost_per_1k": 0.75,
+        "code_review_cost_per_1k": 0.675,
+        "structured_extraction_cost_per_1k": 0.2025
       }
     },
     {
@@ -4359,15 +4359,15 @@
     {
       "provider": "Qwen",
       "model_id": "qwen/qwen3.5-9b",
-      "input_price_per_mtok": 0.056,
-      "output_price_per_mtok": 0.082,
+      "input_price_per_mtok": 0.07,
+      "output_price_per_mtok": 0.103,
       "context_length": 262144,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.489,
-        "code_review_cost_per_1k": 0.291,
-        "structured_extraction_cost_per_1k": 0.1086
+        "tech_summary_cost_per_1k": 0.6115,
+        "code_review_cost_per_1k": 0.3645,
+        "structured_extraction_cost_per_1k": 0.1359
       }
     },
     {
