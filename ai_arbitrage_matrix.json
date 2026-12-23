@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T15:23:56.658351Z",
-  "total_models": 488,
+  "last_updated": "2026-12-23T20:59:37.604613Z",
+  "total_models": 489,
   "models": [
     {
       "provider": "Openai",
@@ -229,15 +229,29 @@
     {
       "provider": "Juice",
       "model_id": "juice/juice-1",
-      "input_price_per_mtok": 3.2,
-      "output_price_per_mtok": 17.6,
+      "input_price_per_mtok": 4.0,
+      "output_price_per_mtok": 22.0,
       "context_length": 32000,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 34.4,
-        "code_review_cost_per_1k": 36.0,
-        "structured_extraction_cost_per_1k": 10.08
+        "tech_summary_cost_per_1k": 43.0,
+        "code_review_cost_per_1k": 45.0,
+        "structured_extraction_cost_per_1k": 12.6
+      }
+    },
+    {
+      "provider": "Scaledown",
+      "model_id": "scaledown/toolcall-fast",
+      "input_price_per_mtok": 0.04,
+      "output_price_per_mtok": 0.0,
+      "context_length": 100000,
+      "tokens_per_sec": 0,
+      "latency_ms": 0,
+      "tasks": {
+        "tech_summary_cost_per_1k": 0.32,
+        "code_review_cost_per_1k": 0.12,
+        "structured_extraction_cost_per_1k": 0.06
       }
     },
     {
@@ -258,28 +272,28 @@
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "input_price_per_mtok": 0.024,
-      "output_price_per_mtok": 0.091,
+      "output_price_per_mtok": 0.088,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.2375,
-        "code_review_cost_per_1k": 0.2085,
-        "structured_extraction_cost_per_1k": 0.0633
+        "tech_summary_cost_per_1k": 0.236,
+        "code_review_cost_per_1k": 0.204,
+        "structured_extraction_cost_per_1k": 0.0624
       }
     },
     {
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
-      "input_price_per_mtok": 0.55,
-      "output_price_per_mtok": 1.4,
+      "input_price_per_mtok": 0.21,
+      "output_price_per_mtok": 1.1,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 5.1,
-        "code_review_cost_per_1k": 3.75,
-        "structured_extraction_cost_per_1k": 1.245
+        "tech_summary_cost_per_1k": 2.23,
+        "code_review_cost_per_1k": 2.28,
+        "structured_extraction_cost_per_1k": 0.645
       }
     },
     {
@@ -467,15 +481,15 @@
     {
       "provider": "Amazon",
       "model_id": "amazon/ergo-1.0:batch",
-      "input_price_per_mtok": 0.448,
-      "output_price_per_mtok": 1.357,
+      "input_price_per_mtok": 0.485,
+      "output_price_per_mtok": 1.466,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 4.2625,
-        "code_review_cost_per_1k": 3.3795,
-        "structured_extraction_cost_per_1k": 1.0791
+        "tech_summary_cost_per_1k": 4.613,
+        "code_review_cost_per_1k": 3.654,
+        "structured_extraction_cost_per_1k": 1.1673
       }
     },
     {
@@ -1391,15 +1405,15 @@
     {
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "input_price_per_mtok": 0.3,
-      "output_price_per_mtok": 1.2,
+      "input_price_per_mtok": 0.21,
+      "output_price_per_mtok": 1.1,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 3.0,
-        "code_review_cost_per_1k": 2.7,
-        "structured_extraction_cost_per_1k": 0.81
+        "tech_summary_cost_per_1k": 2.23,
+        "code_review_cost_per_1k": 2.28,
+        "structured_extraction_cost_per_1k": 0.645
       }
     },
     {
@@ -2133,15 +2147,15 @@
     {
       "provider": "~deepseek",
       "model_id": "~deepseek/deepseek-flash-latest:tee",
-      "input_price_per_mtok": 0.55,
-      "output_price_per_mtok": 1.4,
+      "input_price_per_mtok": 0.21,
+      "output_price_per_mtok": 1.1,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 5.1,
-        "code_review_cost_per_1k": 3.75,
-        "structured_extraction_cost_per_1k": 1.245
+        "tech_summary_cost_per_1k": 2.23,
+        "code_review_cost_per_1k": 2.28,
+        "structured_extraction_cost_per_1k": 0.645
       }
     },
     {
@@ -4079,15 +4093,15 @@
     {
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4-pro",
-      "input_price_per_mtok": 0.8671,
-      "output_price_per_mtok": 1.5228,
+      "input_price_per_mtok": 0.715,
+      "output_price_per_mtok": 1.5298,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 7.6982,
-        "code_review_cost_per_1k": 4.8855,
-        "structured_extraction_cost_per_1k": 1.7575
+        "tech_summary_cost_per_1k": 6.4849,
+        "code_review_cost_per_1k": 4.4397,
+        "structured_extraction_cost_per_1k": 1.5314
       }
     },
     {
@@ -4177,15 +4191,15 @@
     {
       "provider": "Z-ai",
       "model_id": "z-ai/glm-5.1",
-      "input_price_per_mtok": 0.966,
-      "output_price_per_mtok": 3.036,
+      "input_price_per_mtok": 1.25,
+      "output_price_per_mtok": 4.0,
       "context_length": 204800,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 9.246,
-        "code_review_cost_per_1k": 7.452,
-        "structured_extraction_cost_per_1k": 2.3598
+        "tech_summary_cost_per_1k": 12.0,
+        "code_review_cost_per_1k": 9.75,
+        "structured_extraction_cost_per_1k": 3.075
       }
     },
     {
@@ -4205,15 +4219,15 @@
     {
       "provider": "Google",
       "model_id": "google/gemma-4-26b-a4b-it",
-      "input_price_per_mtok": 0.075,
-      "output_price_per_mtok": 0.225,
+      "input_price_per_mtok": 0.0638,
+      "output_price_per_mtok": 0.1913,
       "context_length": 262144,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.7125,
-        "code_review_cost_per_1k": 0.5625,
-        "structured_extraction_cost_per_1k": 0.18
+        "tech_summary_cost_per_1k": 0.606,
+        "code_review_cost_per_1k": 0.4783,
+        "structured_extraction_cost_per_1k": 0.1531
       }
     },
     {
