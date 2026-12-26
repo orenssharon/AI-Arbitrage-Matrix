@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T23:38:39.253351Z",
+  "last_updated": "2026-12-26T03:58:24.620926Z",
   "total_models": 490,
   "models": [
     {
@@ -299,15 +299,15 @@
     {
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "input_price_per_mtok": 0.03,
-      "output_price_per_mtok": 0.176,
+      "input_price_per_mtok": 0.026,
+      "output_price_per_mtok": 0.151,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.328,
-        "code_review_cost_per_1k": 0.354,
-        "structured_extraction_cost_per_1k": 0.0978
+        "tech_summary_cost_per_1k": 0.2835,
+        "code_review_cost_per_1k": 0.3045,
+        "structured_extraction_cost_per_1k": 0.0843
       }
     },
     {
@@ -1391,15 +1391,15 @@
     {
       "provider": "Minimax",
       "model_id": "minimax/minimax-m3.1-flash",
-      "input_price_per_mtok": 0.075,
-      "output_price_per_mtok": 0.3,
+      "input_price_per_mtok": 0.15,
+      "output_price_per_mtok": 0.6,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.75,
-        "code_review_cost_per_1k": 0.675,
-        "structured_extraction_cost_per_1k": 0.2025
+        "tech_summary_cost_per_1k": 1.5,
+        "code_review_cost_per_1k": 1.35,
+        "structured_extraction_cost_per_1k": 0.405
       }
     },
     {
