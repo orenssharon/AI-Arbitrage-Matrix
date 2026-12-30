@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T01:03:03.082436Z",
+  "last_updated": "2026-12-30T11:27:52.959137Z",
   "total_models": 491,
   "models": [
     {
@@ -327,15 +327,15 @@
     {
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "input_price_per_mtok": 0.038,
-      "output_price_per_mtok": 0.135,
+      "input_price_per_mtok": 0.05,
+      "output_price_per_mtok": 0.15,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.3715,
-        "code_review_cost_per_1k": 0.3165,
-        "structured_extraction_cost_per_1k": 0.0975
+        "tech_summary_cost_per_1k": 0.475,
+        "code_review_cost_per_1k": 0.375,
+        "structured_extraction_cost_per_1k": 0.12
       }
     },
     {
@@ -537,15 +537,15 @@
     {
       "provider": "Amazon",
       "model_id": "amazon/ergo-1.0:batch",
-      "input_price_per_mtok": 0.489,
-      "output_price_per_mtok": 1.467,
+      "input_price_per_mtok": 0.496,
+      "output_price_per_mtok": 1.451,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 4.6455,
-        "code_review_cost_per_1k": 3.6675,
-        "structured_extraction_cost_per_1k": 1.1736
+        "tech_summary_cost_per_1k": 4.6935,
+        "code_review_cost_per_1k": 3.6645,
+        "structured_extraction_cost_per_1k": 1.1793
       }
     },
     {
@@ -1419,15 +1419,15 @@
     {
       "provider": "Minimax",
       "model_id": "minimax/minimax-m3.1-flash",
-      "input_price_per_mtok": 0.075,
-      "output_price_per_mtok": 0.3,
+      "input_price_per_mtok": 0.15,
+      "output_price_per_mtok": 0.6,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.75,
-        "code_review_cost_per_1k": 0.675,
-        "structured_extraction_cost_per_1k": 0.2025
+        "tech_summary_cost_per_1k": 1.5,
+        "code_review_cost_per_1k": 1.35,
+        "structured_extraction_cost_per_1k": 0.405
       }
     },
     {
@@ -4107,15 +4107,15 @@
     {
       "provider": "Deepseek",
       "model_id": "deepseek/deepseek-v4-pro",
-      "input_price_per_mtok": 0.89,
-      "output_price_per_mtok": 1.5069,
+      "input_price_per_mtok": 0.9,
+      "output_price_per_mtok": 1.7,
       "context_length": 1048576,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 7.8735,
-        "code_review_cost_per_1k": 4.9303,
-        "structured_extraction_cost_per_1k": 1.7871
+        "tech_summary_cost_per_1k": 8.05,
+        "code_review_cost_per_1k": 5.25,
+        "structured_extraction_cost_per_1k": 1.86
       }
     },
     {
@@ -4233,15 +4233,15 @@
     {
       "provider": "Google",
       "model_id": "google/gemma-4-26b-a4b-it",
-      "input_price_per_mtok": 0.0638,
-      "output_price_per_mtok": 0.1913,
+      "input_price_per_mtok": 0.0455,
+      "output_price_per_mtok": 0.221,
       "context_length": 262144,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.606,
-        "code_review_cost_per_1k": 0.4783,
-        "structured_extraction_cost_per_1k": 0.1531
+        "tech_summary_cost_per_1k": 0.4745,
+        "code_review_cost_per_1k": 0.468,
+        "structured_extraction_cost_per_1k": 0.1346
       }
     },
     {
@@ -4275,15 +4275,15 @@
     {
       "provider": "Google",
       "model_id": "google/gemma-4-31b-it",
-      "input_price_per_mtok": 0.083,
-      "output_price_per_mtok": 0.139,
+      "input_price_per_mtok": 0.061,
+      "output_price_per_mtok": 0.103,
       "context_length": 262144,
       "tokens_per_sec": 0,
       "latency_ms": 0,
       "tasks": {
-        "tech_summary_cost_per_1k": 0.7335,
-        "code_review_cost_per_1k": 0.4575,
-        "structured_extraction_cost_per_1k": 0.1662
+        "tech_summary_cost_per_1k": 0.5395,
+        "code_review_cost_per_1k": 0.3375,
+        "structured_extraction_cost_per_1k": 0.1224
       }
     },
     {
